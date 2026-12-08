@@ -1,0 +1,13 @@
+{
+  "appId": "id.my.eclipseverse.app",
+  "appName": "EclipseVerse",
+  "webDir": "www",
+  "server": {
+    "url": "https://eclipseverse.my.id",
+    "cleartext": false,
+    "allowNavigation": ["eclipseverse.my.id", "*.eclipseverse.my.id"]
+  },
+  "android": {
+    "backgroundColor": "#0a0a0f"
+  }
+}
